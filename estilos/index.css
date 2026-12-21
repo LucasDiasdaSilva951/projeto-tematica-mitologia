@@ -79,7 +79,7 @@ header > span:hover {
 
 header > nav {
     display: none;
-    width: 90%;
+    width: 100%;
     margin: 15px;
     padding-right: 45px;
     padding-left: 45px;
