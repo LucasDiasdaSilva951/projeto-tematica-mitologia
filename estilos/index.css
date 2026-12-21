@@ -81,8 +81,8 @@ header > nav {
     display: none;
     width: 100%;
     margin: 15px;
-    padding-right: 25px;
-    padding-left: 25px;
+    padding-right: 45px;
+    padding-left: 45px;
 }
 
 header > nav > div {
@@ -108,6 +108,7 @@ header > nav > div > a:hover {
 
 main {
     box-shadow: 1px 1px 0px rgba(0, 0, 0, 0.466);
+    width: 100%;
 }
 
 section#inicio {
