@@ -38,11 +38,14 @@
     --cortituloprincipal: rgb(153, 153, 96);
 }
 
+body {
+    width: 100%;
+}
+
 main {
     background-image: linear-gradient(to bottom, darkred, black);
     padding: 50px;
     text-align: center;
-    width: 100%;
 }
 
 main > div {
