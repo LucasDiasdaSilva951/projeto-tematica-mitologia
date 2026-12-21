@@ -84,20 +84,36 @@ header > nav {
 header > nav > div {
     display: flex;
     flex-flow: row nowrap;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
     margin-top: 10px;
     font-weight: bolder;
-    width: 100%;
 }
 
 header > nav > div > a {
     padding-inline: 24px;
     font-size: 20px;
-    text-decoration: none;
-    text-align: center;
+    text-decoration: none;    
     color: white;
     text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.575);
+}
+
+header > nav > div > a[title="Início do Site"] {
+    padding-inline: 22px;
+    font-size: 20px;
+    text-decoration: none;
+    color: white;
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.575);
+    align-self: flex-start;
+}
+
+header > nav > div > a[title="Seção de Explorar as outras áreas do site"] {
+    padding-inline: 22px;
+    font-size: 20px;
+    text-decoration: none;
+    color: white;
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.575);
+    align-self: flex-end;
 }
 
 header > nav > div > a:hover {
