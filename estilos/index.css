@@ -84,7 +84,7 @@ header > nav {
 header > nav > div {
     display: flex;
     flex-flow: row nowrap;
-    justify-content: center;
+    justify-content: space-evenly;
     align-items: center;
     align-items: center;
     margin-top: 10px;
@@ -93,8 +93,8 @@ header > nav > div {
 }
 
 header > nav > div > a {
-    padding-inline: 10px;
-    font-size: 15px;
+    padding-inline: 20px;
+    font-size: 20px;
     text-decoration: none;
     text-align: center;
     color: white;
