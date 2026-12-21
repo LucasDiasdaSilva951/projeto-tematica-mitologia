@@ -35,7 +35,8 @@
 }
 
 body {
-  background-image: url("../imagem-fundo-pagina-criaturas/castelo-fogo-img-celular.png");  
+    background-image: linear-gradient(to bottom, darkred, black);  
+    transition: all 0.4s;
 }
 
 main {
@@ -47,28 +48,18 @@ main {
     text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.267);
 }
 
-main > img {
-    width: 95%;
-}
-
-main > h1 {
-    font: 45px var(--fonte2);
-    padding-top: 15px;
-    text-shadow: 2px 2px 0px black;
-}
-
-main > p {
-    font: 20px var(--fonte5);
-    padding-bottom: 15px;
-}
-
 main > section {
     background-color: rgb(134, 104, 61);
     width: 100%;
     padding: 40px;
     margin: 15px;
     box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.479);
-    border: 2px solid brown;
+    border: 5px solid brown;
+}
+
+main > section > p,
+ul > li {
+    color: rgb(243, 243, 243);
 }
 
 main > section > p, strong {
@@ -83,4 +74,88 @@ main > section > h3 {
 main > section > p, h3, ul > li {
     padding: 5px;
     font-size: 30px;
+}
+
+section:hover {
+    background-color: rgb(136, 129, 73);
+    border: 5px solid darkred;
+}
+
+section > h3, 
+p > strong,
+p > span {
+    color: rgb(59, 16, 16);
+}
+
+main > h1 {
+    font: 45px var(--fonte2);
+    padding-top: 15px;
+    text-shadow: 2px 2px 0px black;
+}
+
+main > p {
+    font: 20px var(--fonte5);
+    padding-bottom: 15px;
+    text-shadow: 2px 2px 0px black;
+}
+
+main > img {
+    width: 95%;
+    height: 600px;
+    border: 5px solid rgb(255, 129, 129);
+    text-shadow: 2px 2px 0px black;
+    aspect-ratio: 16/9;
+}
+
+main > img:hover {
+    border: 5px solid darkred;
+    transform: scale(90%, 90%);
+}
+
+main > h1 {
+    color: rgb(192, 178, 96);
+    text-shadow: 2px 2px 0px black;
+}
+
+main > h1:hover {
+    color: darkorange;
+}
+
+main > h3 {
+    font-size: 25px;
+    color: whitesmoke;
+    text-shadow: 2px 2px 0px black;
+}
+
+li {
+    list-style: none;
+}
+
+@media (min-width: 668px) {
+    body {
+        transition: all 0.4s;
+    }
+
+    main > img {
+        height: 500px;
+    }
+
+    main > h1 {
+        font-size: 60px;
+    }
+
+    main > h3 {
+        font-size: 35px;
+    }
+}
+
+@media  screen and (min-width: 668px) {
+    main {
+        align-items: center;    
+        justify-content: center;
+    }
+
+    main > img {
+        width: 500px;
+    }
 }

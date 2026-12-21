@@ -1,0 +1,114 @@
+@charset "UTF-8";
+
+@charset "UTF-8";
+
+@font-face { 
+    font-family: "Cinzel Decorative";
+    src: url("../fontes-de-texto/CinzelDecorative-Black.ttf");
+} /* Fonte para logotipo e títulos ornamentais */
+
+@font-face {
+    font-family: "Cinzel";
+    src: url("../fontes-de-texto/Cinzel-VariableFont_wght.ttf");
+} /* Fonte para títulos de página e nomes das criaturas */
+
+@font-face {
+    font-family: "Cormorant";
+    src: url("../fontes-de-texto/CormorantGaramond-VariableFont_wght.ttf");
+} /* Fonte para subtítulos e narrativas */
+
+@font-face {
+    font-family: "IM Fell";
+    src: url("../fontes-de-texto/IMFellEnglish-Regular.ttf");
+} /* Fonte para registros e documentos antigos */
+
+@font-face {
+    font-family: "Lora";
+    src: url("../fontes-de-texto/Lora-VariableFont_wght.ttf");
+} /* Fonte para descrições e textos longos */
+
+:root {
+    /* Fontes de texto */
+    --fonte1: "Cinzel Decorative";
+    --fonte2: "Cinzel";
+    --fonte3: "Cormorant";
+    --fonte4: "IM Fell";
+    --fonte5: "Lora";
+
+    /* Cores */
+    --cor1: rgb(170, 94, 75);
+    --cor2: rgb(209, 209, 154);
+    --cor3: rgb(58, 33, 5);
+}
+
+body {
+    background-image: linear-gradient(to bottom, darkred, rgb(65, 45, 20));
+}
+
+section {
+    padding: 20px;
+}
+
+section > h1 {
+    font: bold 50px var(--fonte2);
+    text-align: center;
+    color: var(--cor2);
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.623);
+}
+
+section > h3 {
+    font: bold 40px var(--fonte3);
+    text-align: center;
+    color: white;
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.623);
+
+}
+
+ol {
+    list-style-type: none;
+    display: flex;
+    flex-flow: column nowrap;
+    text-align: center;
+    padding: 15px;
+}
+
+li {
+    margin: 15px;
+    padding: 20px;
+    background-color: var(--cor3);
+    border: 3px solid brown;
+    box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.432);
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.623);
+
+}
+
+li > h3 {
+    font: bold 30px var(--fonte3);
+    color: white;
+    padding-inline: 15px;
+}
+
+li > p {
+    font: 25px var(--fonte5);
+    color: white;
+    padding-inline: 25px;
+    margin: 20px;
+}
+
+strong {
+    color: rgb(177, 164, 164);
+}
+
+main img {
+    width: 60%;
+    margin: 15px;
+    border: 3px solid rgb(255, 0, 0);
+    box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.555);
+}
+
+@media screen and (min-width: 668px) {
+    img {
+        width: 50%;
+        height: 650px;
+    }
+}

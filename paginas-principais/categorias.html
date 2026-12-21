@@ -6,77 +6,69 @@
     <link rel="stylesheet" href="../estilos/index.css">
     <link rel="stylesheet" href="../estilos/categorias.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+    <script src="https://kit.fontawesome.com/f7d651e5b1.js" crossorigin="anonymous"></script>
     <title>Categorias</title>
 </head>
 <body>
-   <header>
+    <header>
         <h1>MANUAL DA MITOLOGIA</h1>
         <span class="material-symbols-outlined" onclick="clickMenu()">menu</span>
         <nav class="menu">
             <div>
-                <a href="index.html" target="_self" rel="icon">Início</a>
-                <a href="bestiario.html" target="_self" rel="next">Bestiário</a>
-                <a href="categorias.html" target="_self" rel="next">Explorar</a>
-                <a href="../paginas-comunidade/contato.html" target="_self" rel="next">Contato</a>
-                <a href="../paginas-institucionais/sobre.html" target="_self" rel="next">Sobre</a>
-                <a href="pesquisa.html"><span class="material-symbols-outlined">search</span></a>
+                <a href="index.html" target="_self" rel="icon" title="Início do Site"><i class="fa-solid fa-house"></i></a>
+                <a href="bestiario.html" target="_self" rel="next" title="Bestiário do Site"><i class="fa-solid fa-book"></i></a>
+                <a href="categorias.html" target="_self" rel="next" title="Categorias do Site"><i class="fa-solid fa-pager"></i></a>
+                <a href="../paginas-comunidade/contato.html" target="_self" rel="next" title="Área de Contato do Site"><i class="fa-solid fa-address-book"></i></a>
+                <a href="../paginas-institucionais/sobre.html" target="_self" rel="next" title="Sobre Nós"><i class="fa-solid fa-info"></i></a>
+                <a href="pesquisa.html" target="_self" rel="next" title="Seção de Explorar as outras áreas do site"><i class="fa-solid fa-magnifying-glass"></i></a>
             </div>
         </nav>
     </header>
     <main>
         <h1>Categorias</h1>
         <p>Navegue pelas categorias e veja as principais criaturas da ficção.</p>
-        <section>
-            
-            <h1>Categorias de criaturas</h1>
-
-            <h2>Mitologia</h2>
-
+        <h1 class="categorias">Categorias de criaturas</h1>
+        <section id="criaturas">
             <a href="../categorias/mitologias.html" rel="next" target="_self">
                 <h3>🏛️ Mitologias</h3>
             </a>
             
-            <h2>Folclore</h2>
-
             <a href="../categorias/folclore.html" rel="next" target="_self">
                 <h3>🧜🏻‍♀️ Folclore</h3>
             </a>
             
-            <h2>Horror Cósmico</h2>
-
             <a href="../categorias/horror_cosmico.html" rel="next" target="_self">
                 <h3>🌌 Horror Cósmico</h3>
             </a>
-
-            <h2>Criaturas Literárias</h2>
             
             <a href="../categorias/criaturas_literarias.html" rel="next" target="_self">
-                <h3>🧛🏻 Criaturas Literárias</h3>
+                <h3 style="height: 144px;">🧛🏻 Criaturas Literárias</h3>
             </a>
-            
-            <h2>Jogos e Lendas</h2>
 
             <a href="../categorias/criaturas-jogos-lendas.html" target="_self" rel="next">
                 <h3>👾 Jogos e Lendas</h3> 
             </a>
+        </section>
 
-            <h1>Outras seções</h1>
-            <h2>Seção da Comunidade</h2>
+        <h1 class="categorias">Outras seções</h1>
+        <h2>Seção da Comunidade</h2>
+
+        <section id="contato">   
             <a href="../paginas-comunidade/contato.html" target="_self" rel="next">
                 <h3>🔗 Contato</h3>
             </a>
 
-            <h2>Seção de Conhecimentos</h2>
+        </section>
+
+        <h1 class="categorias">Seção de Conhecimentos</h1>
+
+        <section>
             <a href="../paginas-conhecimento/equipamentos.html" target="_self" rel="next">
                 <h3>🔧 Equipamentos</h3>
             </a>
 
-            <a href="../paginas-conhecimento/glossario.html" target="_self" rel="next">
+            <a href="../paginas-conhecimento/glossario.html" target="_self" rel="next" id="glossario">
                 <h3>📖 Glossário</h3>
-            </a>
-
-            <a href="../paginas-conhecimento/linhagens.html" target="_self" rel="next">
-                <h3>🩸 Linhagens</h3>
             </a>
 
             <a href="../paginas-conhecimento/registros.html" target="_self" rel="next">

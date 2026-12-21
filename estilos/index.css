@@ -44,16 +44,20 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    transition: all 0.5s;
 }
 
 header {
     padding: 15px;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
     flex-flow: row wrap;
-    background-image: url("../outras-imagens/fundo-lava.jpg");
+    background-color: rgb(22, 11, 11);
     box-shadow: 1px 1px 0px rgba(0, 0, 0, 0.432);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 header > h1 {
@@ -75,28 +79,29 @@ header > span:hover {
 
 header > nav {
     display: none;
+    width: 100%;
 }
 
 header > nav > div {
     display: flex;
+    justify-content: center;
     align-items: center;
-    justify-content: space-between;
     margin-top: 10px;
     font-family: var(--fonte2);
     font-weight: bolder;
 }
 
-header > nav > div > * {
-    padding-inline: 5px;
-    font-size: 17px;
+header > nav > div > a {
+    padding-inline: 25px;
+    font-size: 20px;
     text-decoration: none;
     color: white;
     text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.575);
 }
 
-header > nav > div > *:hover {
-    color: var(--vermelho);
-    transition: 0.3s;
+header > nav > div > a:hover {
+    color: rgb(148, 93, 67);
+    transition: 0.3s ease;
 }
 
 main {
@@ -107,9 +112,10 @@ section#inicio {
     padding: 20px;
     display: flex;
     flex-flow: column wrap;
-    background-image: url("../outras-imagens/castelo-medieval-img.png");
+    background-color: rg;
     background-position: center center;
     position: relative;
+    background-color: rgb(49, 34, 34);
 }
 
 section#inicio > h1 {
@@ -118,8 +124,9 @@ section#inicio > h1 {
     color: var(--cor2);
     text-shadow: 1px 1px 0px black;
     padding: 20px;
-    background-image: url("../outras-imagens/fundo-fogo.jpg");
+    background-color: rgb(46, 15, 15);
     background-position: center center;
+    border: 3px solid darkred;
 }
 
 section#inicio > p {
@@ -127,16 +134,16 @@ section#inicio > p {
     color: white;        
     text-shadow: 1px 1px 0px black;
     padding: 20px;
-    background-image: url("../outras-imagens/fundo-fogo.jpg");
+    background-color: rgb(14, 13, 13);
+    border: 1px solid darkred;
 }
 
 section#inicio > button {
     margin: 15px;
     padding: 15px;
-    border: 20px solid transparent;
-    border-image: url("../bordas/borda-fogo.png") 450 stretch;
+    border: 5px solid darkred;
     border-image-width: auto;
-    background-color: transparent;
+    background-color: rgb(17, 6, 6);
 }
 
 section#inicio > button > a {
@@ -155,7 +162,15 @@ section.paginas {
     display: flex;
     flex-flow: column nowrap;
     align-items: center;
-    background-image: url("../outras-imagens/fundo-medieval-pagprincipal.jpg");
+    background-color: rgb(49, 34, 34);
+}
+
+section.paginas > h1 {
+    font: bold 40px var(--fonte2);
+    padding: 15px;
+    color: white;
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.425);
+    text-align: center;
 }
 
 section.paginas > a > div.seções {
@@ -182,7 +197,7 @@ section.paginas > a > div#folclore {
 }
 
 section.paginas > a > div#folclore:hover {
-    background-image: linear-gradient(to bottom, rgb(26, 19, 19), rgb(39, 39, 182));
+    background-image: linear-gradient(to bottom, rgb(94, 75, 75), rgb(39, 39, 182));
     transition: 0.4s;
 }
 
@@ -202,7 +217,7 @@ section.paginas > a > div#criaturas-livros {
 }
 
 section.paginas > a > div#criaturas-livros:hover {
-    background-image: linear-gradient(to left, rgb(83, 68, 68), rgb(31, 31, 49));
+    background-image: linear-gradient(to left, rgb(219, 170, 170), rgb(159, 159, 231));
     width: 90vw;
 }
 
@@ -247,4 +262,45 @@ section.paginas > a > div.seções > img {
 
 a {
     text-decoration: none;
+}
+
+@media (min-width: 668px) {
+    header {
+        flex-flow: row nowrap;
+    }
+
+    header > nav > div {
+        justify-content: flex-end;
+    }
+
+    header > span {
+        display: none!important;
+    }
+
+    header > nav {
+        display: block;
+    }
+
+    section.paginas {
+        flex-flow: row wrap;
+        justify-content: center;
+        transition: section 0.4s;
+    }
+
+    section.paginas > h1 {
+        width: 100%;
+    }
+
+    section.paginas > a > div.seções > p {
+    font: bolder 15px var(--fonte1);
+    }
+    
+    section.paginas > a > div.seções > img {
+    height: 80px;
+    }
+
+    section.paginas > a > div.seções { 
+        width: 200px!important;
+        height: 170px!important;
+    }
 }

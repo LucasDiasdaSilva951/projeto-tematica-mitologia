@@ -34,6 +34,10 @@
     --fonte5: "Lora";
 }
 
+* {
+    transition: all 0.4s;
+}
+
 body {
     background-image: linear-gradient(to bottom, darkred, black);
 }
@@ -42,6 +46,7 @@ main {
     display: flex;
     flex-flow: column nowrap;
     align-items: center;
+    justify-content: center;
     text-align: center;
     padding: 15px;
 }
@@ -63,6 +68,7 @@ main > section {
     flex-flow: column nowrap;
     text-align: center;
     padding: 15px;
+    width: 95%;
 }
 
 main > section > section {
@@ -100,4 +106,25 @@ main > section > section > article > img {
     width: 100%;
     height: 500px;
     padding: 10px;
+}
+
+@media screen and (min-width: 668px) {
+    * {
+        transition: all 0.4s;
+    }
+
+    main > section {
+        width: 100%;
+    }
+    
+    main > section > section > article > img {
+        height: 450px;
+    }
+}
+
+@media screen and (min-width: 900px) {
+    main > section > section > article > img {
+        height: 750px;
+        width: 100%;
+    }
 }
