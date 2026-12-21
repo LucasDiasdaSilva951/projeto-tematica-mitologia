@@ -84,7 +84,7 @@ header > nav {
 header > nav > div {
     display: flex;
     flex-flow: row nowrap;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     align-items: center;
     margin-top: 10px;
