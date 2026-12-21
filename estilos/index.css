@@ -1,0 +1,250 @@
+@charset "UTF-8";
+
+@font-face { 
+    font-family: "Cinzel Decorative";
+    src: url("../fontes-de-texto/CinzelDecorative-Black.ttf");
+} /* Fonte para logotipo e títulos ornamentais */
+
+@font-face {
+    font-family: "Cinzel";
+    src: url("../fontes-de-texto/Cinzel-VariableFont_wght.ttf");
+} /* Fonte para títulos de página e nomes das criaturas */
+
+@font-face {
+    font-family: "Cormorant";
+    src: url("../fontes-de-texto/CormorantGaramond-VariableFont_wght.ttf");
+} /* Fonte para subtítulos e narrativas */
+
+@font-face {
+    font-family: "IM Fell";
+    src: url("../fontes-de-texto/IMFellEnglish-Regular.ttf");
+} /* Fonte para registros e documentos antigos */
+
+@font-face {
+    font-family: "Lora";
+    src: url("../fontes-de-texto/Lora-VariableFont_wght.ttf");
+} /* Fonte para descrições e textos longos */
+
+:root {
+    /* Fontes de texto */
+    --fonte1: "Cinzel Decorative";
+    --fonte2: "Cinzel";
+    --fonte3: "Cormorant";
+    --fonte4: "IM Fell";
+    --fonte5: "Lora";
+    
+    /* Cores */
+    --cor1: rgb(170, 94, 75);
+    --cor2: rgb(209, 209, 154);
+    --cor3: rgb(58, 33, 5);
+    --vermelho: red;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-flow: row wrap;
+    background-image: url("../outras-imagens/fundo-lava.jpg");
+    box-shadow: 1px 1px 0px rgba(0, 0, 0, 0.432);
+}
+
+header > h1 {
+    color: var(--cor1);
+    font-family: var(--fonte1);
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.432);
+    font-size: 25px;
+}
+
+header > span {
+    display: block;
+    color: white;
+}
+
+header > span:hover {
+    color: var(--vermelho);
+    cursor: pointer;
+}
+
+header > nav {
+    display: none;
+}
+
+header > nav > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-family: var(--fonte2);
+    font-weight: bolder;
+}
+
+header > nav > div > * {
+    padding-inline: 5px;
+    font-size: 17px;
+    text-decoration: none;
+    color: white;
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.575);
+}
+
+header > nav > div > *:hover {
+    color: var(--vermelho);
+    transition: 0.3s;
+}
+
+main {
+    box-shadow: 1px 1px 0px rgba(0, 0, 0, 0.466);
+}
+
+section#inicio {
+    padding: 20px;
+    display: flex;
+    flex-flow: column wrap;
+    background-image: url("../outras-imagens/castelo-medieval-img.png");
+    background-position: center center;
+    position: relative;
+}
+
+section#inicio > h1 {
+    font-family: var(--fonte2);
+    font-weight: bolder;
+    color: var(--cor2);
+    text-shadow: 1px 1px 0px black;
+    padding: 20px;
+    background-image: url("../outras-imagens/fundo-fogo.jpg");
+    background-position: center center;
+}
+
+section#inicio > p {
+    font-family: var(--fonte5);
+    color: white;        
+    text-shadow: 1px 1px 0px black;
+    padding: 20px;
+    background-image: url("../outras-imagens/fundo-fogo.jpg");
+}
+
+section#inicio > button {
+    margin: 15px;
+    padding: 15px;
+    border: 20px solid transparent;
+    border-image: url("../bordas/borda-fogo.png") 450 stretch;
+    border-image-width: auto;
+    background-color: transparent;
+}
+
+section#inicio > button > a {
+    text-decoration: none;
+    color: white;
+    font-family: var(--fonte2);
+    font-size: 20px;
+}
+
+section#inicio > button > a:hover {
+    color: var(--vermelho);
+    transition: 0.4s;
+}
+
+section.paginas {
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    background-image: url("../outras-imagens/fundo-medieval-pagprincipal.jpg");
+}
+
+section.paginas > a > div.seções {
+    padding: 25px;
+    margin: 15px;
+    text-align: center;
+    width: 90%;
+    box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.568);
+}
+
+section.paginas > a > div#mitologia {
+    background-image: linear-gradient(to right, rgb(45, 75, 45), rgb(56, 50, 50));
+    width: 90vw;
+}
+
+section.paginas > a > div#mitologia:hover {
+    background-image: linear-gradient(to top, rgb(26, 19, 19), darkgreen);
+    transition: 0.4s;
+}
+
+section.paginas > a > div#folclore {
+    background-image: linear-gradient(to left, rgb(54, 53, 53), rgb(44, 44, 85));
+    width: 90vw;
+}
+
+section.paginas > a > div#folclore:hover {
+    background-image: linear-gradient(to bottom, rgb(26, 19, 19), rgb(39, 39, 182));
+    transition: 0.4s;
+}
+
+section.paginas > a > div#horror-cosmico {
+    background-image: linear-gradient(to left, rgb(14, 13, 13), blue);
+    width: 90vw;
+}
+
+section.paginas > a > div#horror-cosmico:hover {
+    background-image: linear-gradient(to left, rgb(44, 5, 5), rgb(111, 111, 156));
+    width: 90vw;
+}
+
+section.paginas > a > div#criaturas-livros {
+    background-image: linear-gradient(to right, darkgray, white);
+    width: 90vw;
+}
+
+section.paginas > a > div#criaturas-livros:hover {
+    background-image: linear-gradient(to left, rgb(83, 68, 68), rgb(31, 31, 49));
+    width: 90vw;
+}
+
+section.paginas > a > div#criaturas-jogos-lendas {
+    background-image: linear-gradient(to bottom, rgb(37, 73, 37), rgb(230, 230, 171));
+    width: 90vw;
+}
+
+section.paginas > a > div#criaturas-jogos-lendas:hover {
+    background-image: linear-gradient(to bottom, rgb(16, 233, 16), rgb(119, 190, 119));
+    width: 90vw;
+}
+
+section.paginas > a > div.seções > p {
+    font: bolder 30px var(--fonte1);
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.534);
+}
+
+section.paginas > a > div#mitologia > p {
+    color: rgb(66, 207, 66);
+}
+
+section.paginas > a > div#folclore > p {
+    color: darkgray;
+}
+
+section.paginas > a > div#horror-cosmico > p {
+    color: rgb(225, 226, 233);
+}
+
+section.paginas > a > div#criaturas-livros > p {
+    color: rgb(78, 70, 112);
+}
+
+section.paginas > a > div#criaturas-jogos-lendas > p {
+    color: rgb(59, 68, 42);
+}
+
+section.paginas > a > div.seções > img {
+    height: 150px;
+}
+
+a {
+    text-decoration: none;
+}

@@ -1,0 +1,41 @@
+@charset "UTF-8";
+
+main > img {
+    border: 2px solid rgb(226, 223, 18);
+}
+
+main > img:hover {
+    transition: all 0.4s;
+    border: 2px solid goldenrod;
+}
+
+main > h1 {
+    color: rgb(211, 45, 45);
+}
+
+main > h1:hover {
+    transition: all 0.4s;
+    color: darkred;
+}
+
+main > p {
+    color: whitesmoke;
+}
+
+section:hover {
+    transition: all 0.4s;
+    background-color: rgb(100, 69, 69);
+    border-color: rgb(4, 4, 7);
+    color: red;
+}
+
+section > h3, 
+p > strong,
+p > span {
+    color: rgb(41, 14, 14);
+}
+
+main > section > p,
+ul > li {
+    color: rgb(243, 243, 243);
+}

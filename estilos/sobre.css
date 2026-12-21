@@ -1,0 +1,81 @@
+@charset "UTF-8";
+
+@font-face { 
+    font-family: "Cinzel Decorative";
+    src: url("../fontes-de-texto/CinzelDecorative-Black.ttf");
+} /* Fonte para logotipo e títulos ornamentais */
+
+@font-face {
+    font-family: "Cinzel";
+    src: url("../fontes-de-texto/Cinzel-VariableFont_wght.ttf");
+} /* Fonte para títulos de página e nomes das criaturas */
+
+@font-face {
+    font-family: "Cormorant";
+    src: url("../fontes-de-texto/CormorantGaramond-VariableFont_wght.ttf");
+} /* Fonte para subtítulos e narrativas */
+
+@font-face {
+    font-family: "IM Fell";
+    src: url("../fontes-de-texto/IMFellEnglish-Regular.ttf");
+} /* Fonte para registros e documentos antigos */
+
+@font-face {
+    font-family: "Lora";
+    src: url("../fontes-de-texto/Lora-VariableFont_wght.ttf");
+} /* Fonte para descrições e textos longos */
+
+:root {
+    /* Fontes de texto */
+    --fonte1: "Cinzel Decorative";
+    --fonte2: "Cinzel";
+    --fonte3: "Cormorant";
+    --fonte4: "IM Fell";
+    --fonte5: "Lora";
+}
+
+body {
+    background-image: url("../outras-imagens/fundo-tema-papiro.jpg");
+}
+
+main {
+    padding: 50px;
+    background-color: rgba(0, 0, 0, 0.404);
+}
+
+main > section {
+    display: flex;
+    flex-flow: column nowrap;
+    text-align: center;
+    padding: 10px;
+}
+
+main > section > h1 {
+    color: rgb(31, 26, 14);
+    font-family: var(--fonte1);
+    padding-bottom: 15px;
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.445);
+}
+
+main > section > article {
+    display: flex;
+    text-align: center;
+    flex-flow: column wrap;
+}
+
+main > section > article > p {
+    color: white;
+    font-family: var(--fonte5);
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.726);
+    padding: 20px;
+}
+
+main > section > article > img#minotauro {
+    height: 950px;
+    width: 100%;
+}
+
+main > section > article > img#bordarubi {
+    padding: 0;
+    height: 100px;
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../estilos/index.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+    <title>Manual da Mitologia</title>
+</head>
+<body>
+    <header>
+        <h1>MANUAL DA MITOLOGIA</h1>
+        <span class="material-symbols-outlined" onclick="clickMenu()">menu</span>
+        <nav class="menu">
+            <div>
+                <a href="index.html" target="_self" rel="icon">Início</a>
+                <a href="bestiario.html" target="_self" rel="next">Bestiário</a>
+                <a href="categorias.html" target="_self" rel="next">Explorar</a>
+                <a href="../paginas-comunidade/contato.html" target="_self" rel="next">Contato</a>
+                <a href="../paginas-institucionais/sobre.html" target="_self" rel="next">Sobre</a>
+                <a href="pesquisa.html"><span class="material-symbols-outlined">search</span></a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="inicio">
+            <h1>Bem-vindo ao Manual da Mitologia</h1>
+            <p>Um vasto catálogo de criaturas lendárias, mitológicas e monstruosas, reunidas em um único lugar.</p>
+            <button><a href="bestiario.html">Explorar o Bestiário</a></button>
+        </section>
+        <section class="paginas">
+            <a href="../categorias/mitologias.html" target="_self" rel="next">
+                <div class="seções" id="mitologia">
+                    <img src="../imagens-png/mitologia-png.png" alt="Imagem simbolizando a mitologia">
+                    <br>
+                    <p>Mitologias</p>
+                </div>
+            </a>
+            <a href="../categorias/folclore.html" target="_self" rel="next">
+                <div class="seções" id="folclore">
+                    <img src="../imagens-png/folclore-png.png" alt="Imagem simbolizando o folclore">
+                    <br>
+                    <p>Folclore</p>
+                </div>
+            </a>
+            <a href="../categorias/horror_cosmico.html" target="_self" rel="next">
+                <div class="seções" id="horror-cosmico">
+                    <img src="../imagens-png/horror-cosmico-png.png" alt="Imagem simbolizando o horror cósmico">
+                    <br>
+                    <p>Horror Cósmico</p>
+                </div>
+            </a>
+            <a href="../categorias/criaturas_literarias.html" target="_self" rel="next">
+                <div class="seções" id="criaturas-livros">
+                    <img src="../imagens-png/criaturas-lendarias-png.png" alt="Imagem simbolizando as criaturas literária">
+                    <br>
+                    <p>Criaturas Literárias</p>
+                </div>
+            </a>
+            <a href="../categorias/criaturas-jogos-lendas.html" target="_self" rel="next">
+                <div class="seções" id="criaturas-jogos-lendas">
+                    <img src="../imagens-png/criaturas-jogos.png" alt="Imagem simbolizando as criaturas gigantes em jogos e lendas">
+                    <br>
+                    <p>Jogos e Lendas</p>
+                </div>
+            </a>
+        </section>
+    </main>
+    <script src="../scripts/menu.js"></script>
+</body>
+</html>

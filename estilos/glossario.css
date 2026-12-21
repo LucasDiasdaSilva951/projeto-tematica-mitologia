@@ -1,0 +1,103 @@
+@charset "UTF-8";
+
+@font-face { 
+    font-family: "Cinzel Decorative";
+    src: url("../fontes-de-texto/CinzelDecorative-Black.ttf");
+} /* Fonte para logotipo e títulos ornamentais */
+
+@font-face {
+    font-family: "Cinzel";
+    src: url("../fontes-de-texto/Cinzel-VariableFont_wght.ttf");
+} /* Fonte para títulos de página e nomes das criaturas */
+
+@font-face {
+    font-family: "Cormorant";
+    src: url("../fontes-de-texto/CormorantGaramond-VariableFont_wght.ttf");
+} /* Fonte para subtítulos e narrativas */
+
+@font-face {
+    font-family: "IM Fell";
+    src: url("../fontes-de-texto/IMFellEnglish-Regular.ttf");
+} /* Fonte para registros e documentos antigos */
+
+@font-face {
+    font-family: "Lora";
+    src: url("../fontes-de-texto/Lora-VariableFont_wght.ttf");
+} /* Fonte para descrições e textos longos */
+
+:root {
+    /* Fontes de texto */
+    --fonte1: "Cinzel Decorative";
+    --fonte2: "Cinzel";
+    --fonte3: "Cormorant";
+    --fonte4: "IM Fell";
+    --fonte5: "Lora";
+}
+
+body {
+    background-image: linear-gradient(to bottom, darkred, black);
+}
+
+main {
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+}
+
+main > h1 {
+    font: bolder 35px var(--fonte2);
+    text-shadow: 1px 1px 0px black;
+    color: white;
+}
+
+main > p {
+    font-family: var(--fonte5);
+    text-shadow: 1px 1px 0px black;
+    color: white;
+}
+
+main > section {
+    display: flex;
+    flex-flow: column nowrap;
+    text-align: center;
+    padding: 15px;
+}
+
+main > section > section {
+    margin: 25px;
+    color: white;
+    background-color: rgb(185, 73, 59);
+    border: 3px solid rgb(48, 46, 46);
+    box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.308);
+}
+
+main > section > section > h1 {
+    font: bolder 55px var(--fonte3);
+    text-shadow: 1px 1px 0px black;
+    background-color: black;
+}
+
+main > section > section > article {
+    margin: 15px;
+    padding: 15px;
+    text-align: initial;
+}
+
+main > section > section > article > h3 {
+    font: bolder 45px var(--fonte3);
+    text-shadow: 1px 1px 0px black;
+}
+
+main > section > section > article > p {
+    padding-top: 15px;
+    font: 30px var(--fonte5);
+    text-shadow: 1px 1px 0px black;
+}
+
+main > section > section > article > img {
+    width: 100%;
+    height: 500px;
+    padding: 10px;
+}

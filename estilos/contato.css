@@ -1,0 +1,165 @@
+@charset "UTF-8";
+
+@font-face { 
+    font-family: "Cinzel Decorative";
+    src: url("../fontes-de-texto/CinzelDecorative-Black.ttf");
+} /* Fonte para logotipo e títulos ornamentais */
+
+@font-face {
+    font-family: "Cinzel";
+    src: url("../fontes-de-texto/Cinzel-VariableFont_wght.ttf");
+} /* Fonte para títulos de página e nomes das criaturas */
+
+@font-face {
+    font-family: "Cormorant";
+    src: url("../fontes-de-texto/CormorantGaramond-VariableFont_wght.ttf");
+} /* Fonte para subtítulos e narrativas */
+
+@font-face {
+    font-family: "IM Fell";
+    src: url("../fontes-de-texto/IMFellEnglish-Regular.ttf");
+} /* Fonte para registros e documentos antigos */
+
+@font-face {
+    font-family: "Lora";
+    src: url("../fontes-de-texto/Lora-VariableFont_wght.ttf");
+} /* Fonte para descrições e textos longos */
+
+:root {
+    /* Fontes de texto */
+    --fonte1: "Cinzel Decorative";
+    --fonte2: "Cinzel";
+    --fonte3: "Cormorant";
+    --fonte4: "IM Fell";
+    --fonte5: "Lora";
+}
+
+body {
+    background-image: url("../outras-imagens/fundo-tema-papiro.jpg");
+}
+
+main > section {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 15px;  
+    background-color: rgba(0, 0, 0, 0.507);
+}
+
+main > section > img {    
+    height: 800px;
+    width: 100%;
+    margin: 15px;
+}
+
+main > section > form {
+    display: flex;
+    flex-flow: column nowrap;
+    margin: 15px;
+    padding: 15px;
+    width: 90%;    
+    text-align: center;
+    position: relative;
+}
+
+main > section > form > label {
+    color: brown;
+    align-self: flex-start;
+}
+
+main > section > form > label#pessoa {
+    position: absolute;
+    bottom: 585px;
+    left: 20px;
+}
+
+main > section > form > label#pessoa > span {
+    font-size: 35px;
+}
+
+main > section > form > label#email {
+    position: absolute;
+    bottom: 400px;
+    left: 20px;
+}
+
+main > section > form > label#email > span {
+    font-size: 30px;
+}
+
+main > section > form > label#chat {
+    position: absolute;
+    bottom: 210px;
+    left: 20px;
+}
+
+main > section > form > label#chat > span {
+    font-size: 30px;
+}
+
+main > section > form > input#enviar:hover {
+    cursor: pointer;
+    background-color: green;
+    transition: 0.4s;
+}
+
+main > section > form > label#enviar {
+    position: absolute;
+    bottom: 71px;
+    left: 240px;
+}
+
+main > section > form > input, textarea {
+    padding: 45px;
+    margin-bottom: 15px;    
+}
+
+main > section > form > input:focus-within, textarea:focus-within {
+    color: white;
+    background-color: black;
+    transition: 0.4s;
+}
+
+main > section > form > input[type="submit"] {
+    background-color: red;
+    color: whitesmoke;
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.418);
+    font-size: 20px;
+    border: 2px solid rgb(31, 27, 27);
+}
+
+input[type="submit"]:hover {
+    border-color: rgb(54, 10, 10);
+}
+
+main > section > h1 {
+    font: bolder 35px var(--fonte2);
+    color: goldenrod;
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.418);}
+
+main > section > p {
+    color: whitesmoke;
+    font: bold 25px var(--fonte5);        
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.418);
+}
+
+main > section > form > h3 {
+    color: goldenrod;
+    font: bolder 45px var(--fonte3);
+    padding: 15px;
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.418);
+}
+
+main > section > form > p {
+    color: whitesmoke;
+    font: bolder 25px var(--fonte5);
+    padding: 15px;
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.418);
+}
+
+main > section > form > p {
+    align-self: flex-start;
+}
