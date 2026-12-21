@@ -75,7 +75,7 @@ main > p {
 section.criaturas > a {
     text-align: center;
     text-decoration: none;
-    font: 50px var(--fonte2);
+    font: 30px var(--fonte2);
     color: white;
     text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.521);
 }
@@ -84,6 +84,7 @@ section.criaturas > a > div {
     background-color: rgb(29, 20, 14);
     border: 5px solid rgb(116, 77, 77);
     padding: 5px;
+    width: 100%;
 }
 
 section.criaturas > a > div:hover {
@@ -102,9 +103,7 @@ section.criaturas > a > div > img {
 
 section.criaturas > a > div > img {
     height: 400px;
-    width: 90%;
-    max-width: 100%;
-    margin: 0;
+    width: 400px;
 }
 
 @media screen and (min-width: 668px) {
