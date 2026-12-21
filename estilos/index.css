@@ -79,6 +79,10 @@ header > span:hover {
 
 header > nav {
     display: none;
+    width: 100%;
+    margin: 15px;
+    padding-right: 25px;
+    padding-left: 25px;
 }
 
 header > nav > div {
@@ -91,29 +95,10 @@ header > nav > div {
 }
 
 header > nav > div > a {
-    padding-inline: 24px;
     font-size: 20px;
     text-decoration: none;    
     color: white;
     text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.575);
-}
-
-header > nav > div > a[title="Início do Site"] {
-    padding-inline: 22px;
-    font-size: 20px;
-    text-decoration: none;
-    color: white;
-    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.575);
-    align-self: flex-start;
-}
-
-header > nav > div > a[title="Seção de Explorar as outras áreas do site"] {
-    padding-inline: 22px;
-    font-size: 20px;
-    text-decoration: none;
-    color: white;
-    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.575);
-    align-self: flex-end;
 }
 
 header > nav > div > a:hover {
