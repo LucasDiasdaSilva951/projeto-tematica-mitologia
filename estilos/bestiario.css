@@ -42,6 +42,8 @@ main {
     background-image: linear-gradient(to bottom, darkred, black);
     text-align: center;
     width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
 }
 
 main > div {
@@ -81,7 +83,8 @@ section.criaturas > a {
 section.criaturas > a > div {
     background-color: rgb(29, 20, 14);
     border: 5px solid rgb(116, 77, 77);
-    padding: 5px;}
+    padding: 5px;
+}
 
 section.criaturas > a > div:hover {
     background-color: rgb(32, 30, 30);
@@ -100,6 +103,8 @@ section.criaturas > a > div > img {
 section.criaturas > a > div > img {
     height: 400px;
     width: 90%;
+    max-width: 100%;
+    margin: 0;
 }
 
 @media screen and (min-width: 668px) {
@@ -113,10 +118,6 @@ section.criaturas > a > div > img {
         font: 20px var(--fonte2);
         color: white;
         text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.521);
-    }
-
-    section.criaturas > a > div {
-        width: 100%;      
     }
     
     section.criaturas > a > div > p {
