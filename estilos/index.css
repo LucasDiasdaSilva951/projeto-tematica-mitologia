@@ -79,22 +79,24 @@ header > span:hover {
 
 header > nav {
     display: none;
-    width: 100%;
 }
 
 header > nav > div {
     display: flex;
-    justify-content: center;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
     align-items: center;
     margin-top: 10px;
-    font-family: var(--fonte2);
     font-weight: bolder;
+    height: 100%;
 }
 
 header > nav > div > a {
-    padding-inline: 25px;
-    font-size: 20px;
+    padding-inline: 10px;
+    font-size: 15px;
     text-decoration: none;
+    text-align: center;
     color: white;
     text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.575);
 }
