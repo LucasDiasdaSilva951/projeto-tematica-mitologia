@@ -85,7 +85,7 @@ main > section#pesquisa > article > h1 {
 main > section#pesquisa > article > input[type="search"] {
     padding: 15px;
     height: 50px;
-    width: 400px;
+    width: calc(100vw - 150px);
     margin: 5px;
     background-color: black;
     color: gray;
@@ -95,7 +95,7 @@ main > section#pesquisa > article > input[type="search"] {
 
 main > section#pesquisa > article > input[type="submit"] {
     height: 50px;
-    width: 400px;
+    width: 45%;
     background-color: darkred;
     font-family: var(--fonte1);
     font-weight: bolder;
@@ -106,7 +106,6 @@ main > section#pesquisa > article > input[type="submit"] {
 
 main > section#pesquisa > article > input[type="search"]:hover {
     background-color: whitesmoke;
-
 }
 
 main > section#pesquisa > article > input[type="submit"]:hover {
