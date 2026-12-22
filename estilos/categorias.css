@@ -42,7 +42,7 @@ main {
 }
 
 main > h1 {
-    font: bolder 45px var(--fonte2);
+    font: bolder 37px var(--fonte2);
     color: goldenrod;
     text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.274);
 }
