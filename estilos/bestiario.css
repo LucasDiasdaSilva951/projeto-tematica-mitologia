@@ -117,6 +117,7 @@ section.criaturas > a > div > img {
 
     section.criaturas > a > div > img {       
         height: 250px;
+        width: 100%;
     }
 }
 
