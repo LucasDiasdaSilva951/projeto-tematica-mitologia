@@ -78,7 +78,7 @@ section.criaturas > a {
     font: 30px var(--fonte2);
     color: white;
     text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.521);
-    width: 85%;
+    width: 90%;
 }
 
 section.criaturas > a > div {
@@ -95,7 +95,7 @@ section.criaturas > a > div:hover {
 section.criaturas > a > div > img {
     border: 5px solid rgb(104, 93, 74);
     height: 400px;
-    width: calc(100% - 50px);
+    width: calc(100% - 10px);
 }
 
 @media screen and (min-width: 668px) {
