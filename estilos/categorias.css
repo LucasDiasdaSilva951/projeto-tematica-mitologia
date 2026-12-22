@@ -71,7 +71,7 @@ main > section {
     display: flex;
     flex-flow: column nowrap;
     justify-content: center;
-    padding: 20px;
+    padding: 15px;
     text-align: center;
 }
 
@@ -79,7 +79,7 @@ main > section > a {
     background-color: rgb(109, 6, 6);
     text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.486);
     border: 5px solid rgb(235, 230, 229); 
-    margin: 5px;
+    margin-bottom: 5px;
     box-shadow: 1px 1px 0px rgba(0, 0, 0, 0.486);
     width: calc(100% + 15px);
 }
